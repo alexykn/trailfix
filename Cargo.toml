@@ -1,0 +1,21 @@
+[package]
+name = "trailfix"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90.0"
+authors = ["Alexander Knott <alexander.knott@posteo.de>"]
+description = "Trim trailing whitespace and ensure single newline at EOF"
+repository = "https://github.com/alexykn/trailfix"
+license = "MIT OR Apache-2.0"
+keywords = ["whitespace", "formatter", "trim", "cli", "unix"]
+categories = ["command-line-utilities", "text-processing"]
+readme = "README.md"
+
+[[bin]]
+name = "tf"
+path = "src/main.rs"
+
+[dependencies]
+
+[lints.clippy]
+pedantic = "warn"
